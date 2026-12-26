@@ -1,0 +1,18 @@
+{
+  "name": "tech-expedition-basecamp",
+  "private": true,
+  "type": "module",
+  "description": "Code for the hands-on missions on techexpedition.dev.",
+  "license": "MIT",
+  "repository": "github:DanWahlin/tech-expedition-basecamp",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "deploy": "node tools/foundry-lab.mjs deploy",
+    "open": "node tools/foundry-lab.mjs open",
+    "verify": "node missions/crystal-foundry/verify.mjs --source azure --trigger cli",
+    "verify:steps": "node missions/crystal-foundry/verify.mjs --source azure --trigger cli --test-steps",
+    "cleanup": "node tools/foundry-lab.mjs remove"
+  }
+}

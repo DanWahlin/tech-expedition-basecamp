@@ -1,0 +1,6 @@
+.DS_Store
+.azure/
+.env
+.env.*
+.state/
+node_modules/

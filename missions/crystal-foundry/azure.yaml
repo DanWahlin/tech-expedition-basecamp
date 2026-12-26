@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+# The Crystal Foundry: SmartTodo's Functions API and a Microsoft Foundry resource. After each
+# `azd up` or `azd deploy`, the postdeploy hook runs the room's verifier. The verifier reports to
+# the room engine if it is running (npm run start:azure in the repo root). `interactive` lets azd
+# show a hook's output; without it, azd hides the results.
+name: crystal-forge
+
+services:
+  api:
+    project: ./api
+    language: js
+    host: function
+
+hooks:
+  preprovision:
+    windows:
+      shell: pwsh
+      run: node ../../tools/foundry-lab.mjs guard
+    posix:
+      shell: sh
+      run: node ../../tools/foundry-lab.mjs guard
+  predown:
+    windows:
+      shell: pwsh
+      run: node ../../tools/foundry-lab.mjs inventory
+      interactive: true
+    posix:
+      shell: sh
+      run: node ../../tools/foundry-lab.mjs inventory
+      interactive: true
+  postdeploy:
+    windows:
+      shell: pwsh
+      run: node ./verify.mjs --source azure --trigger "azd hook"
+      interactive: true
+      continueOnError: true
+    posix:
+      shell: sh
+      run: node ./verify.mjs --source azure --trigger "azd hook"
+      interactive: true
+      continueOnError: true

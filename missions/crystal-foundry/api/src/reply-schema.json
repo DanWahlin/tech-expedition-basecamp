@@ -1,0 +1,16 @@
+{
+  "name": "checklist",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "actions": {
+        "type": "array",
+        "description": "3 to 5 short, concrete action steps",
+        "items": { "type": "string" }
+      }
+    },
+    "required": ["actions"],
+    "additionalProperties": false
+  }
+}
