@@ -120,7 +120,7 @@ function confirmOwner({ deleting }) {
   if (unknown.length) throw new Error(`This run did not tag: ${unknown.map(item => `${item.type} ${item.name}`).join(', ')}. Stop and inspect the group. Do not delete it.`);
   console.log(`${group} · subscription ending ${subscription.slice(-6)} · run tags match.`);
   for (const item of items) console.log(`${item.type}: ${item.name}`);
-  console.log('This lab created every resource in this list. No resources were deleted.');
+  console.log('✓ This lab created every resource in this list.');
 }
 
 // ---------- one command to deploy, open and remove a lab ----------
