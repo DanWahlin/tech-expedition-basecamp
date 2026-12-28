@@ -3,7 +3,7 @@
 SmartTodo is a small web app. Its API must turn a todo, such as "Plan the team offsite", into 3 to 5 action steps
 with an AI model in Microsoft Foundry. It does not work. Find out why, and fix it. Each fix opens one of five locks.
 
-- **Time:** about 15 minutes to deploy, then 20 to 40 minutes to play
+- **Time:** 3 to 15 minutes to deploy, then 20 to 40 minutes to play
 - **Cost:** usually less than $1 if you remove the lab after play. This is an estimate, not a limit. Azure prices change by region.
 - **Play here:** [techexpedition.dev](https://techexpedition.dev/missions/crystal-foundry/)
 
@@ -42,7 +42,7 @@ npm run deploy
 
 The command first checks your tools, your access and the model quota. Then it shows the subscription, the resources and the cost. Nothing is deployed until you type `y`.
 
-The deployment takes about 15 minutes. Keep the terminal open. While you wait, explore a lesson on the website. When the lab is ready, your browser opens the mission with your lab already selected. Sign in and start at lock 1.
+The deployment usually takes 3 to 15 minutes. Keep the terminal open. While you wait, explore a lesson on the website. When the lab is ready, your browser opens the mission with your lab already selected. Sign in and start at lock 1.
 
 If no page opens, use the link in the terminal, or run `npm run open`.
 

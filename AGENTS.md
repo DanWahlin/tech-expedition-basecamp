@@ -16,7 +16,7 @@ This repository has labs for the missions on https://techexpedition.dev. Each la
 
 1. Run `npm run deploy` from the repository root, without `--yes`. It only checks the computer and shows a plan.
 2. Show the learner the subscription, the region, the resources and the cost. Wait for clear approval.
-3. Then run the command that the plan shows. It takes about 15 minutes. Do not stop it.
+3. Then run the command that the plan shows. It usually takes 3 to 15 minutes. Do not stop it.
 4. When it finishes, give the learner the link from the output. All locks are closed at the start. Do not try to fix them.
 
 If the script reports a problem, explain it and help the learner fix that problem only.

@@ -15,7 +15,7 @@ Practice mode has the same mission with simulated resources.
 
 | Mission | What you learn | Time | Azure cost |
 |---|---|---|---|
-| [The Crystal Foundry](missions/crystal-foundry/README.md) | Connect an app to an AI model in Microsoft Foundry with managed identity | 15 min to deploy, 20 to 40 min to play | Usually less than $1 |
+| [The Crystal Foundry](missions/crystal-foundry/README.md) | Connect an app to an AI model in Microsoft Foundry with managed identity | 3 to 15 min to deploy, 20 to 40 min to play | Usually less than $1 |
 
 ## Quick start
 

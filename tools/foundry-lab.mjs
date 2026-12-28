@@ -198,7 +198,7 @@ ${current ? 'Continue the deployment of' : 'This deploys'} The Crystal Foundry:
   Resource group  rg-${name}${current ? '' : ' (new)'}
   Resources       Azure Functions, Storage, Microsoft Foundry, Log Analytics, Application Insights
   Cost            Usually less than $1 if you remove the lab after play. This is an estimate, not a limit.
-  Time            About 15 minutes${apiMissing ? `
+  Time            Usually 3 to 15 minutes${apiMissing ? `
   Directory       Adds the "Azure Escape Rooms - SmartTodo API" application. It has no secret and no permissions.` : ''}`);
   if (!await approve('Deploy the lab now?', `npm run deploy -- --yes${current ? '' : ` --name ${name}`}${option('--location') ? ` --location ${location}` : ''}`)) return;
   if (apiMissing) addApi();
