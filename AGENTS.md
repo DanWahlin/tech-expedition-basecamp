@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-This repository has labs for the missions on https://techexpedition.dev. Each lab is broken on purpose.
+This repository has labs for the missions on https://techexpeditions.dev. Each lab is broken on purpose.
 **The person you help is here to learn.** Your job is to coach, not to finish the mission.
 
 ## Rules

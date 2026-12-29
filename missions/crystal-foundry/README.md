@@ -5,7 +5,7 @@ with an AI model in Microsoft Foundry. It does not work. Find out why, and fix i
 
 - **Time:** 3 to 15 minutes to deploy, then 20 to 40 minutes to play
 - **Cost:** usually less than $1 if you remove the lab after play. This is an estimate, not a limit. Azure prices change by region.
-- **Play here:** [techexpedition.dev](https://techexpedition.dev/missions/crystal-foundry/)
+- **Play here:** [techexpeditions.dev](https://techexpeditions.dev/missions/crystal-foundry/)
 
 ## What you need
 
@@ -35,8 +35,8 @@ az account set --subscription <name-or-id>
 ## Deploy the lab
 
 ```text
-git clone https://github.com/DanWahlin/tech-expedition-basecamp.git
-cd tech-expedition-basecamp
+git clone https://github.com/DanWahlin/tech-expeditions-basecamp.git
+cd tech-expeditions-basecamp
 npm run deploy
 ```
 

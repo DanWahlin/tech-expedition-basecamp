@@ -1,7 +1,7 @@
-# Tech Expedition Basecamp
+# Tech Expeditions Basecamp
 
 Every expedition starts at base camp. This repository has the code for the hands-on missions on
-[techexpedition.dev](https://techexpedition.dev).
+[techexpeditions.dev](https://techexpeditions.dev).
 
 In a mission, you deploy a small app to your own Azure subscription. The app is broken on purpose.
 You find the cause, fix it with GitHub Copilot or your own tools, and see the result in a 3D world on the website.
@@ -33,8 +33,8 @@ azd config set auth.useAzCliAuth true
 **2. Get the code and deploy the mission.**
 
 ```text
-git clone https://github.com/DanWahlin/tech-expedition-basecamp.git
-cd tech-expedition-basecamp
+git clone https://github.com/DanWahlin/tech-expeditions-basecamp.git
+cd tech-expeditions-basecamp
 npm run deploy
 ```
 
@@ -71,7 +71,7 @@ help you without giving away the answers. You can ask, for example:
 ## Get help
 
 Read [Troubleshooting](missions/crystal-foundry/README.md#troubleshooting) first. If that does not help,
-[open an issue](https://github.com/DanWahlin/tech-expedition-basecamp/issues). Do not put subscription IDs, email
+[open an issue](https://github.com/DanWahlin/tech-expeditions-basecamp/issues). Do not put subscription IDs, email
 addresses or tokens in an issue.
 
 ## License

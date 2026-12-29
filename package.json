@@ -1,10 +1,10 @@
 {
-  "name": "tech-expedition-basecamp",
+  "name": "tech-expeditions-basecamp",
   "private": true,
   "type": "module",
-  "description": "Code for the hands-on missions on techexpedition.dev.",
+  "description": "Code for the hands-on missions on techexpeditions.dev.",
   "license": "MIT",
-  "repository": "github:DanWahlin/tech-expedition-basecamp",
+  "repository": "github:DanWahlin/tech-expeditions-basecamp",
   "engines": {
     "node": ">=22"
   },

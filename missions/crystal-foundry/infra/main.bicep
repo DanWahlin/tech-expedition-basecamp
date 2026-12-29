@@ -21,7 +21,7 @@ param labRunId string
 @minValue(1)
 @maxValue(100)
 param requestLimit int = 12
-param siteOrigins array = ['https://techexpedition.dev', 'https://white-rock-0555a230f.8.azurestaticapps.net']
+param siteOrigins array = ['https://techexpeditions.dev', 'https://techexpedition.dev', 'https://white-rock-0555a230f.8.azurestaticapps.net']
 
 var tags = { 'azd-env-name': environmentName, 'escape-room': 'crystal-forge', 'lab-run': labRunId }
 
